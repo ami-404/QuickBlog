@@ -13,7 +13,11 @@ body {
     display: none;
 }
 
-@theme {
+/* @theme {
     --color-primary: #5044e5; 
+} */
+
+:root {
+    --color-primary: 
 }
 
