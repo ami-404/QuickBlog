@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: outfit;
+    src: url(/fonts/Outfit-Regular.ttf);
+}
+
+body {
+    font-family: outfit;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+@theme {
+    --color-primary: #5044e5; 
+}
+
